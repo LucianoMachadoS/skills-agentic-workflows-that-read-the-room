@@ -2,9 +2,10 @@
 
 - Read the workflow source, generated lock, and relevant repository content before
   changing or running a workflow.
-- For `update-github-info`, use Mona's notes and only the configured official
-  GitHub Blog and GitHub Changelog sources. Verify each claim against its source
-  and include a direct source link and publication date when available.
+- For `update-github-info`, use Mona's notes, the configured GitHub Blog and
+  Changelog for factual claims, and Awesome Copilot workflows for workflow
+  examples. Verify claims against their sources and include direct source links
+  and publication dates when available.
 - Limit website content edits to `site/content/github-info.md`. Use the configured
   `create-pull-request` safe output; do not write directly to `main` or merge its
   generated pull requests.
