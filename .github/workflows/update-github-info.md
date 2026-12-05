@@ -3,7 +3,8 @@ name: update-github-info
 description: Propose practical, source-backed updates to Mona's GitHub Info page.
 intent: Keep Mona's GitHub Info content current with useful developer guidance from official GitHub Blog and Changelog posts.
 on:
-  schedule: daily
+  schedule:
+    - cron: '17 9 * * *'
   workflow_dispatch:
   skip-if-match: 'is:pr is:open in:title "[github-info] "'
 permissions:
@@ -32,6 +33,7 @@ safe-outputs:
       - site/content/github-info.md
     base-branch: main
     draft: false
+    fallback-as-issue: false
 ---
 
 # Update GitHub Info
